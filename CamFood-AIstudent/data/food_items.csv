@@ -1,0 +1,15 @@
+food,vegetarian,spicy,south_indian,healthy,budget
+Masala Dosa,1,1,1,1,1
+Idli,1,0,1,1,1
+Plain Dosa,1,0,1,1,1
+Paneer Dosa,1,1,1,1,0
+Sambar Rice,1,1,1,1,1
+Curd Rice,1,0,1,1,1
+Pongal,1,0,1,1,1
+Veg Biryani,1,1,0,1,1
+Veg Fried Rice,1,1,0,1,1
+Veg Burger,1,1,0,0,0
+Pizza,1,1,0,0,0
+Chicken Burger,0,1,0,0,0
+Chicken Biryani,0,1,0,0,0
+Chicken Fried Rice,0,1,0,0,1
